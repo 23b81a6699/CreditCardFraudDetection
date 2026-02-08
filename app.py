@@ -6,8 +6,8 @@ st.set_page_config(page_title="Credit Card Fraud Detection")
 
 st.title("💳 Credit Card Fraud Detection System")
 
-model = joblib.load("models/model.pkl")
-scaler = joblib.load("models/scaler.pkl")
+model = joblib.load("model.pkl")
+scaler = joblib.load("scaler.pkl")
 
 st.write("Enter transaction details:")
 

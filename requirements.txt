@@ -1,7 +1,7 @@
-pandas
-numpy
+xgboost
 scikit-learn
 imbalanced-learn
-xgboost
-streamlit
 joblib
+pandas
+numpy
+streamlit
